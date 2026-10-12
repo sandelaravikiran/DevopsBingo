@@ -63,7 +63,7 @@ export default function Home() {
     { label: '100 Pts', points: 100, color: '#10b981' },
     { label: 'Better Luck Next Time', points: 0, color: '#475569' },
     { label: '200 Pts', points: 200, color: '#3b82f6' },
-    { label: 'Better Luck Next Time', points: 0, color: '#475569' }
+    { label: 'Better Luck Next Time', points: 0, color: '#475569' },
     { label: '300 Pts', points: 300, color: '#f59e0b' },
     { label: 'Better Luck Next Time', points: 0, color: '#475569' },
   ];
