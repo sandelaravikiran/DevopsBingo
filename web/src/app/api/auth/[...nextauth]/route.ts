@@ -1,25 +1,10 @@
-import NextAuth from "next-auth"
-import GoogleProvider from "next-auth/providers/google"
+import { NextResponse } from "next/server"
 
-const handler = NextAuth({
-  providers: [
-    GoogleProvider({
-      clientId: process.env.GOOGLE_CLIENT_ID || "",
-      clientSecret: process.env.GOOGLE_CLIENT_SECRET || "",
-    }),
-  ],
-  pages: {
-    signIn: '/login',
-  },
-  callbacks: {
-    async session({ session, token, user }) {
-      return session;
-    },
-    async jwt({ token, user, account, profile, isNewUser }) {
-      return token;
-    }
-  },
-  secret: process.env.NEXTAUTH_SECRET || "default_secret_for_development_change_in_production",
-})
+// Auth route placeholder - returns empty session
+export async function GET() {
+  return NextResponse.json({ user: null })
+}
 
-export { handler as GET, handler as POST }
+export async function POST() {
+  return NextResponse.json({ user: null })
+}
