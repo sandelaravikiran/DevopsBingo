@@ -87,12 +87,17 @@ railway up
 
 ### Option 4: Render
 
-1. Connect GitHub repo at render.com
-2. Create new Web Service
-3. Runtime: Node
-4. Build: `npm install && npm run build`
-5. Start: `npm start`
-6. Set Port: 3000
+1. Log in to **[render.com](https://render.com)** and connect your GitHub account.
+2. Click **New +** → **Web Service**.
+3. Select your repository: `sandelaravikiran/DevopsBingo`.
+4. Configure service settings:
+   - **Name**: `devops-bingo`
+   - **Root Directory**: `web` *(Required)*
+   - **Runtime**: `Node`
+   - **Build Command**: `npm install && npm run build`
+   - **Start Command**: `npx next start -p $PORT`
+   - **Instance Type**: `Free`
+5. Click **Create Web Service**. Render will automatically build and deploy the Next.js app.
 
 ### Option 5: Self-Hosted (VPS/EC2)
 

@@ -1,0 +1,12 @@
+services:
+  # Next.js Frontend
+  - type: web
+    name: devops-bingo
+    runtime: node
+    plan: free
+    rootDir: web
+    buildCommand: npm install && npm run build
+    startCommand: npx next start -p $PORT
+    envVars:
+      - key: NODE_ENV
+        value: production
