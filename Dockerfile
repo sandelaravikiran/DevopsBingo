@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Install dependencies
 COPY web/package*.json ./
-RUN npm install
+RUN npm install --legacy-peer-deps
 
 # Copy web source files and build
 COPY web/ ./
