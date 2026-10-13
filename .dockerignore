@@ -1,0 +1,10 @@
+node_modules
+web/node_modules
+web/.next
+bingo_backend
+bingo_app
+bingo_env
+.git
+.vscode
+*.png
+*.md
